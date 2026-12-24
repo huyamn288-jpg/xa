@@ -1,0 +1,13 @@
+{
+  "stages": [
+    {
+      "type": "veil:blit",
+      "shader": "blackhole:lens",
+      "in": "minecraft:main",
+      "uniforms": {
+        "BlackHoleCenter": [0.5, 0.5],
+        "BlackHoleSize": 0.03
+      }
+    }
+  ]
+}
